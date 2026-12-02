@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+pdfplumber
+python-docx
+fastapi
+uvicorn
+python-multipart
+pydantic

@@ -1,0 +1,16 @@
+Name: Priya Kumar
+
+Education:
+B.Tech in Information Technology
+
+Skills:
+Python, Java, SQL, Machine Learning,
+Pandas, NumPy, Scikit-learn, Git
+
+Experience:
+3 years of experience in software development.
+
+Projects:
+Developed Python applications.
+Created machine learning models.
+Performed data preprocessing using Pandas.

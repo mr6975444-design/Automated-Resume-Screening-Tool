@@ -1,0 +1,16 @@
+Name: Rahul Sharma
+
+Education:
+B.Tech in Computer Science
+
+Skills:
+Python, SQL, Pandas, NumPy, Excel,
+Power BI, Machine Learning, Git
+
+Experience:
+2 years of experience as a Data Analyst.
+
+Projects:
+Created data analysis dashboards using Power BI.
+Used Python and Pandas for data cleaning.
+Worked with SQL queries and Excel reports.

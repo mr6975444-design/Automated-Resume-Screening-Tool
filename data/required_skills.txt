@@ -1,0 +1,6 @@
+python
+sql
+pandas
+numpy
+excel
+power bi

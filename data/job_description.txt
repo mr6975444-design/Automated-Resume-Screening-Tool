@@ -1,0 +1,12 @@
+Job Title: Junior Data Analyst
+
+We are looking for a Data Analyst
+with knowledge of Python, SQL, Pandas,
+NumPy, Excel and Power BI.
+
+Responsibilities:
+Data cleaning, data analysis,
+report generation and dashboard creation.
+
+Candidates should have at least
+2 years of relevant experience.

@@ -1,0 +1,4 @@
+rank,candidate,similarity,skill_coverage,final_score,matching_skills,missing_skills
+1,resume_1,48.06,100.0,71.43,"python, sql, pandas, numpy, excel, power bi",
+2,resume_2,17.12,66.67,39.42,"python, sql, pandas, numpy","excel, power bi"
+3,resume_3,28.97,50.0,38.43,"sql, excel, power bi","python, pandas, numpy"

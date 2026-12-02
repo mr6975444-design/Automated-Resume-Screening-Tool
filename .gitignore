@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Uploaded files
+api/uploads/
+
+# Next.js
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+
+# Generated files
+.DS_Store

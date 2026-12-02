@@ -1,0 +1,16 @@
+Name: Arjun Reddy
+
+Education:
+Bachelor of Business Administration
+
+Skills:
+Excel, Power BI, SQL, Communication,
+Data Visualization
+
+Experience:
+1 year of experience as a Business Analyst.
+
+Projects:
+Created business reports using Excel.
+Developed Power BI dashboards.
+Performed basic SQL data analysis.
